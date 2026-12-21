@@ -1,0 +1,7 @@
+*.vcd
+*.vvp
+*.fst
+*.log
+*.jou
+*.pb
+__pycache__/
